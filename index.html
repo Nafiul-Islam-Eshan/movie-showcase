@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Showcase</title>
+
+    <!-- Tailwind and daisyUI -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body class="bg-[#0D1117] text-white min-h-screen">
+    <nav class="navbar shadow-sm bg-[#161B22] flex justify-center items-center">
+        <ul class="menu menu-horizontal px-1 justify-center items-center">
+            <li class="hover:bg-[#F08C42]"><a>Home</a></li>
+            <li class="hover:bg-[#F08C42]"><a>About</a></li>
+            <li class="hover:bg-[#F08C42]"><a>Drama</a></li>
+            <li class="hover:bg-[#F08C42]">
+                <details>
+                    <summary>Genres</summary>
+                    <ul class="p-2 bg-[#161B22]  w-40 z-1">
+                        <li class="hover:bg-[#F08C42]"><a>Sci-fi</a></li>
+                        <li class="hover:bg-[#F08C42]"><a>Comedy</a></li>
+                        <li class="hover:bg-[#F08C42]"><a>Action</a></li>
+                        <li class="hover:bg-[#F08C42]"><a>Romantic</a></li>
+                    </ul>
+                </details>
+            </li>
+            <li class="hover:bg-[#F08C42]"><a>Log in</a></li>
+        </ul>
+    </nav>
+
+    <!-- Banner -->
+    <section class="hero min-h-screen" style="background-image: url(https://i.ibb.co.com/ksh4JQGs/earth.jpg);">
+        <div class="hero-content text-neutral-content text-center">
+            <div class="w-full">
+                <h1 class="mb-5 text-5xl font-bold">Interstellar</h1>
+                <p class="mb-5"> "Love is the one thing that transcends the time and space" </p>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/HYVxnPmb15E?si=qGPktxhdTH3gk1wE"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Movie info section -->
+    <section class="py-10 mt-8 w-11/12 mx-auto rounded-lg bg-[#1C2128] space-y-4">
+        <h1 class="text-center text-2xl font-bold underline">Movie Detail and Cast</h1>
+
+        <div class=" flex justify-evenly items-cente">
+            <table class="table">
+                <tbody>
+                    <!-- row 1 -->
+                    <tr>
+                        <th>Release Date</th>
+                        <td>October 26, 2014 (USA)</td>
+                    </tr>
+                    <!-- row 2 -->
+                    <tr>
+                        <th>Director</th>
+                        <td>Christopher Nolan</td>
+                    </tr>
+                    <!-- row 3 -->
+                    <tr>
+                        <th>Music composed by</th>
+                        <td>Hans Zimmer</td>
+                    </tr>
+                    <!-- row 4 -->
+                    <tr>
+                        <th>Awards</th>
+                        <td>Academy Award for Best Visual Effects </td>
+                    </tr>
+                    <!-- row 5 -->
+                    <tr>
+                        <th>Budget</th>
+                        <td>165 million USD (2013)</td>
+                    </tr>
+                    <!-- row 6 -->
+                    <tr>
+                        <th>Screenplay</th>
+                        <td>Christopher Nolan, Jonathan Nolan</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <ul class="list rounded-box shadow-xl w-full">
+
+                <li class="p-4 pb-2 text-md opacity-60 tracking-wide">Main Cast</li>
+
+                <li class="list-row">
+                    <div class="text-4xl font-thin opacity-30 tabular-nums">01</div>
+                    <div><img class="size-10 rounded-box" src="https://i.ibb.co.com/Hfgkp2Px/matthew.jpg" />
+                    </div>
+                    <div class="list-col-grow">
+                        <div>Matthew McConaughey</div>
+                        <div class="text-xs font-semibold opacity-60">Cooper</div>
+                    </div>
+                </li>
+                <li class="list-row">
+                    <div class="text-4xl font-thin opacity-30 tabular-nums">02</div>
+                    <div><img class="size-10 rounded-box" src="https://i.ibb.co.com/cSvT2Ypb/Jessica.jpg" />
+                    </div>
+                    <div class="list-col-grow">
+                        <div>Jessica Chastain</div>
+                        <div class="text-xs font-semibold opacity-60">Murph</div>
+                    </div>
+                </li>
+                <li class="list-row">
+                    <div class="text-4xl font-thin opacity-30 tabular-nums">03</div>
+                    <div><img class="size-10 rounded-box" src="https://i.ibb.co.com/vvrmcTSC/Anne.jpg" />
+                    </div>
+                    <div class="list-col-grow">
+                        <div>Anne Hathaway</div>
+                        <div class="text-xs font-semibold opacity-60">Brand</div>
+                    </div>
+                </li>
+                <li class="list-row">
+                    <div class="text-4xl font-thin opacity-30 tabular-nums">04</div>
+                    <div><img class="size-10 rounded-box" src="https://i.ibb.co.com/GQNHF5RK/Timoth-e.jpg" />
+                    </div>
+                    <div class="list-col-grow">
+                        <div>Timothée Chalamet</div>
+                        <div class="text-xs font-semibold opacity-60">Tom</div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Sign up form -->
+    <section class="hero mt-8 w-1/3 mx-auto rounded-lg">
+        <div class="hero-content flex-col w-full">
+            <div class="card w-full shadow-2xl">
+                <div class="card-body bg-[#1C2128]">
+                    <fieldset class="fieldset space-y-6">
+                        <h1 class="text-xl font-bold underline text-center">Sign in to review</h1>
+                        <div class="">
+                            <label class="label text-sm">Email</label>
+                            <input type="email" class="input w-full text-black" placeholder="Email" />
+                        </div>
+                        <div class="">
+                            <label class="label text-sm">Password</label>
+                            <input type="password" class="input w-full text-black" placeholder="Password" />
+                            <div><a class="link link-hover">Forgot password?</a></div>
+                        </div>
+                        <button class="btn btn-primary mt-4">Sign in</button>
+                    </fieldset>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-700 border-t-gray-900 shadow-2xl py-8 mt-8">
+        <p class="text-center font-serif"> @ 2025 Favourite Movie Showcase. All rights reserved </p>
+    </footer>
+</body>
+
+</html>
